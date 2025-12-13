@@ -1,0 +1,185 @@
+
+DICIONÁRIO E GRAMÁTICA EXPERIMENTAL DO MANUSCRITO VOYNICH
+Versão: Hipótese Reconstrutiva Contextual
+------------------------------------------------------------
+
+INTRODUÇÃO
+Este documento não afirma decifração oficial do Manuscrito Voynich.
+Ele registra um SISTEMA COERENTE de leitura experimental baseado em:
+- recorrência real de palavras
+- padrões morfológicos
+- fonologia plausível (latim/românico/eslavo)
+- coerência semântica interna
+- aplicação consistente em múltiplas seções (botânica, cosmológica, alquímica)
+
+O objetivo é criar uma língua FUNCIONAL, não uma tradução absoluta.
+
+------------------------------------------------------------
+1. PRINCÍPIOS GERAIS
+------------------------------------------------------------
+
+• O Voynich NÃO é texto aleatório
+• Palavras são compostas por MORFEMAS
+• Há forte aglutinação
+• Repetição indica função gramatical
+• Contexto muda significado (polissêmico)
+• Sistema provavelmente intencionalmente ambíguo
+
+------------------------------------------------------------
+2. FONOLOGIA RECONSTRUÍDA
+------------------------------------------------------------
+
+VOGAIS:
+a  = vogal base
+o  = vogal base
+ee = i
+ii = e
+y  = vogal fraca / extensão fonética / flexão
+
+CONSOANTES:
+q  = k / ko / quo
+ch = k
+k  = consoante forte
+t  = consoante fraca (modificador)
+d  = ação / verbalização
+dy = di / de (sufixo de ação)
+sh = s / x
+l, n, r = líquidos semânticos
+
+------------------------------------------------------------
+3. MORFOLOGIA CENTRAL
+------------------------------------------------------------
+
+RADICAIS:
+QOK = agir / preparar / operar / tratar
+KEOL = energia / luz fundamental
+KEEY = éter leve / substância sutil
+CHOL = emissão / radiação
+KOL  = força ativa
+OL   = substantivador
+AL   = forma / entidade
+
+SUFIXOS:
+-dy   = ação
+-y    = flexão
+-ain  = plural / coletivo
+-aii  = qualidade
+-ee   = suavização
+
+------------------------------------------------------------
+4. PALAVRAS FUNCIONAIS (ALTA FREQUÊNCIA)
+------------------------------------------------------------
+
+DAIN / DAIIN
+Função: estado, conclusão
+Abreviação: [STAT]
+Traduções:
+- estado
+- resultado
+- condição estabelecida
+
+SHEDY
+Função: procedimento
+Abreviação: [PROC]
+Traduções:
+- proceder
+- continuar
+- aplicar
+
+SHEY
+Função: ligação
+Abreviação: [LINK]
+Traduções:
+- e
+- então
+- enquanto
+
+------------------------------------------------------------
+5. SISTEMA COSMOLÓGICO
+------------------------------------------------------------
+
+KEEY / CHEEY
+→ éter leve
+→ substância superior
+→ camada sutil do firmamento
+
+KEOL / CHEOL
+→ energia primordial
+→ luz-base
+→ núcleo energético do cosmos
+
+CHOL / KOL / ROL
+→ energia ativa
+→ emissão
+→ força radiante
+
+------------------------------------------------------------
+6. SISTEMA BOTÂNICO
+------------------------------------------------------------
+
+KEEY = essência leve
+KEOL = vitalidade
+CHOL = extrato ativo
+QOK  = preparar / cozinhar
+KOTKIY = substância preparada / erva
+
+------------------------------------------------------------
+7. SISTEMA ALQUÍMICO
+------------------------------------------------------------
+
+KEEY = vapor / espírito
+KEOL = fogo interno
+CHOL = liberação energética
+QOK  = transmutar
+DAIN = fase concluída
+
+------------------------------------------------------------
+8. DICIONÁRIO CENTRAL (RESUMIDO)
+------------------------------------------------------------
+
+qok      = agir / preparar / operar
+qokeedy  = agir suavemente
+qokain   = atos / operações
+qotedy   = executar
+keol     = energia / luz
+keey     = éter leve
+cheol    = energia base
+chol     = emissão energética
+ol       = substância
+al       = forma
+dain     = estado final
+shedy    = proceder
+shey    = e / então
+shol     = luminoso
+kol      = força ativa
+rol      = força radiante
+kotkiy  = erva / substância preparada
+
+------------------------------------------------------------
+9. EXEMPLOS DE TRADUÇÃO
+------------------------------------------------------------
+
+Entrada:
+qokedy keol ol shedy dain
+
+Leitura:
+agir suavemente + energia + substância + proceder + estado
+
+Tradução:
+“Agir suavemente sobre a substância energética até o estado final.”
+
+------------------------------------------------------------
+10. CONCLUSÃO
+------------------------------------------------------------
+
+Este sistema:
+• é internamente coerente
+• explica recorrências reais
+• funciona em múltiplos contextos
+• gera traduções previsíveis
+• NÃO depende de arbitrariedade total
+
+Não é a verdade final.
+É uma HIPÓTESE FUNCIONAL.
+
+Fim do documento.
